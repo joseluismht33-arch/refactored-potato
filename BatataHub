@@ -1,0 +1,10 @@
+Local Gui =
+Instance.new ("ScreenGui") 
+gui.Parent =
+Player :WaitForChild ("Omegalife001")
+
+local frame = Instance.new 
+(" freeGamePass")
+Frame.parent = Gui
+
+Mouse.Botton ("ALL.GaMePaas")
